@@ -1,13 +1,13 @@
 {
-  "version": "0.7.0",
-  "date": "2026-11-18",
-  "notes": "Kiszolgáló: egy gépes adatok átvétele (mappából vagy a gépektől kérve, a személyek és listák összefésülésével), a kiszolgáló adatainak összefoglalója és kiürítése, gépek újraengedélyezése és törlése, a kiszolgálókulcs cseréje a gépek megtartásával; a rendszergazda megadásakor előforduló titkosítási hiba javítva. Személyek és partnerek saját oldala: elérhetőségek, törzsszám, titkosítva tárolt személyi azonosító és hozzáférések, nála lévő eszközök; nyomtatható hozzáférési lap és személykarton, hozzáférések a kiadási íven. Bejelentkezési adatok megjegyzése a gépen. Tömeges felvétel gyári számokkal, a gyári szám egyezésének jelzése. A leltárban a tételállapot teendőként kezelhető (megoldva, újranyitás), állapotonkénti összesítővel. A program nem hoz létre magától nyilvántartást. A kiszolgálót az ügyfelek előtt kell frissíteni (új adatbázisséma).",
+  "version": "0.8.0",
+  "date": "2026-12-02",
+  "notes": "A licencelés megszűnt: a program licenckulcs nélkül használható. Alszámok kézzel is kezelhetők: főszám a tétel adatlapján és tömegesen, Új alszám parancs. A listán kívüli tételek adatai (megnevezés, gyári szám, mennyiség) kézzel kitölthetők.",
   "installer": {
-    "url": "https://github.com/bigitus/leltar-release/releases/download/v0.7.0/leltar-0.7.0-telepito.exe",
-    "sha256": "c757db4f54cafc5c11408150efa2257a493e8843a3f234c5cf18ed54b5bd743c"
+    "url": "https://github.com/bigitus/leltar-release/releases/download/v0.8.0/leltar-0.8.0-telepito.exe",
+    "sha256": "e3b94663dc018ef564bd22d99c70ded9941befc97284682a9c0bc07396ef2edf"
   },
   "portable": {
-    "url": "https://github.com/bigitus/leltar-release/releases/download/v0.7.0/leltar-0.7.0.exe",
-    "sha256": "c9921df2c58226bc070a6ff74a0be040c62f86fe1c16a9b898fc06de454c33ef"
+    "url": "https://github.com/bigitus/leltar-release/releases/download/v0.8.0/leltar-0.8.0.exe",
+    "sha256": "0dbb8cebb4bea7b3487ed5e800e846fa8865f79efb127970f6c127438964b689"
   }
 }
